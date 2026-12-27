@@ -1,6 +1,6 @@
-# PROJECT_NAME
+# 3dcadtrial
 
-What this project is, in one sentence.
+Recreate artefacts of claude 3d cad in onshape
 
 ## Summary
 
