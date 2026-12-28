@@ -2,4 +2,6 @@
 
 Tests that are worth running again live in this folder.
 
-How to run them: (fill in the one command, and name it in the main README too)
+How to run them: `.venv\Scripts\python -m pytest`, from the project folder.
+
+`reference` holds the STEP files that the real parts were printed from.

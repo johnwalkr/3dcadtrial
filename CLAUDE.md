@@ -11,8 +11,8 @@ Recreate artefacts of claude 3d cad in onshape
 - Rationale is why the requirement was made, in my words where possible. Every requirement gets one; ask me when the reason is not known rather than guessing.
 - Tick (✓) only when I agree the requirement has been checked in the built project, and write in Rationale for tick or D how and when it was checked. Use Δ instead of ✓ when I agree it is only partly met, and say what is still missing. The Tick column holds only ✓, Δ or D; it is blank while a requirement has not been checked yet.
 - The README's `## Block diagram`, straight after `## Requirements`, is a Mermaid diagram: one box for each app or program, with its major functions inside it, and labelled arrows for what passes between the apps. Keep it true when the apps, their functions or their connections change. If a block diagram does not make sense for this project, the section holds a one-line note saying why instead.
-- How to build or run it:
-- How to run the tests:
-- Things to be careful with:
+- How to build or run it: `.venv\Scripts\python build.py` writes STEP and STL files to `build/`. First-time setup is in the README.
+- How to run the tests: `.venv\Scripts\python -m pytest`
+- Things to be careful with: `tests/reference` holds the parts that were really printed. Do not overwrite them to make a test pass; only replace them when I have accepted a changed design.
 
 My general rules (AInotes, pushing, testing, where projects live) are in my personal `~/.claude/CLAUDE.md` and are not repeated here.

@@ -17,3 +17,7 @@ __pycache__/
 *.pyc
 build/
 dist/
+
+# Python
+.venv/
+.pytest_cache/
