@@ -150,6 +150,20 @@ What I asked for, in short:
 | Redesign | The hardware store had no steel pins, and I doubted that pins would stay put in thin parts. Build the pins into the parts, print the ball as well, and don't make me reprint the rest. | A rocker with its own pin, one flag with both letters and its own pin, and a click tip in place of the ball |
 | Second print | It worked well, so make one print file with everything and start it. | A complete second fidget, sent to the printer from QIDI Studio |
 
+The assembly drawing, updated for the redesign with built-in pins. It has three sheets, also as a [PDF](docs/assembly-drawing.pdf). The dimensions are model sizes, not measurements of the printed parts.
+
+Sheet 1, the outside from each side, with the main dimensions:
+
+![Sheet 1 of the assembly drawing: top, front, right, back and isometric views with dimensions](docs/assembly-drawing-1.png)
+
+Sheet 2, the parts pulled apart, the parts list and a cut through the snap legs:
+
+![Sheet 2 of the assembly drawing: exploded view with numbered parts, parts list and snap leg section](docs/assembly-drawing-2.png)
+
+Sheet 3, the mechanism, cuts through the click, the assembly steps and the gaps between parts:
+
+![Sheet 3 of the assembly drawing: the mechanism with A down, two sections, assembly steps and a table of fits](docs/assembly-drawing-3.png)
+
 The complete second print, still in the printer. The outlines around some parts are brims, which hold them to the plate and are removed afterwards. Two of the three click tips are spares:
 
 ![The printed parts on the plate inside the 3D printer](docs/photo-in-printer.jpg)
